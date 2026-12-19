@@ -21,7 +21,7 @@ import (
 
 // previewWait bounds how long an owner preview waits for a viewer's first
 // model build.
-const previewWait = 45 * time.Second
+const previewWait = 180 * time.Second
 
 // PreviewHome returns exactly what the Plex front end would serve the
 // viewer in this context (the same assembly as HomeHubsFor and
