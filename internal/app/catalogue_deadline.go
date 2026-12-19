@@ -24,7 +24,7 @@ func catalogueDeadline(surface string, next http.Handler, admission, sqliteBulkA
 	budget := 15 * time.Second
 	if surface == "console" {
 		// The preview may wait for the viewer's first personalization model.
-		budget = 45 * time.Second
+		budget = 180 * time.Second
 	}
 	serve := func(gate, render *semaphore.Weighted) http.Handler {
 		return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
